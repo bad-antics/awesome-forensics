@@ -254,6 +254,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 
 ### Steganography
 
+- [Perfect-Crime](https://github.com/bad-antics/perfect-crime) - Steganography toolkit for embedding and extracting hidden data in images, audio, and video files with multiple encoding algorithms.
 - [Sonicvisualizer](https://www.sonicvisualiser.org)
 - [Steghide](https://github.com/StegHigh/steghide) - is a steganography program that hides data in various kinds of image and audio files
 - [Wavsteg](https://github.com/samolds/wavsteg) - is a steganography program that hides data in various kinds of image and audio files
