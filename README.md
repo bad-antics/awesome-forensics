@@ -144,6 +144,12 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 - [Rekall](https://github.com/google/rekall) - Memory Forensic Framework
 - [volatility](https://github.com/volatilityfoundation/volatility) - The memory forensic framework
 - [VolUtility](https://github.com/kevthehermit/VolUtility) - Web App for Volatility framework
+- [Hyperreal](https://github.com/bad-antics/hyperreal) - Memory forensics beyond reality — negative space analysis, entropy mapping, process hollowing detection, and filesystem temporal anomaly detection
+
+### Process Forensics
+
+- [Simulacra](https://github.com/bad-antics/simulacra) - Ontological process authentication — rootkit detection through genealogical tracing, temporal drift analysis, and order classification
+- [Cool-Memories](https://github.com/bad-antics/cool-memories) - Immutable forensic logging — hash-chained evidence, blockchain-anchored timestamps, and tamper-proof incident recording
 
 ### Network Forensics
 
